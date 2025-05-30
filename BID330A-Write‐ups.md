@@ -1,4 +1,4 @@
-# Intermediate Power BI  
+# Advanced Power BI  
 ## Lessons Learned
 
 This Power BI assignment provided a valuable, hands-on opportunity to deepen my understanding of advanced data visualization and SQL/DAX programming concepts. Expanding upon **Module 4’s** original Power BI dashboard, this week’s module continued to challenge me to think critically about not only how to build visuals, but also how to ensure they interact meaningfully and efficiently.
